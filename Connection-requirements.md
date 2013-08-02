@@ -9,7 +9,7 @@ In order to ensure that the Java driver can connect to the Cassandra/DSE cluster
     rpc_address: IP or hostname reachable from the client
     ```
 
-3.  port 9042 of machines in the cluster is accepting connections
+3.  machines in the cluster can accept connections on **port 9042**
 
     _Note_: the client port can be configured using the `native_transport_port` in `cassandra.yaml`.
 
