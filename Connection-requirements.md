@@ -1,15 +1,15 @@
-In order to ensure that the Java driver can connect to the Cassandra/DSE cluster please check the following requirements:
+In order to ensure that the Java driver can connect to a Cassandra or DSE cluste, check the following requirements:
 
-1.  the cluster is running Apache Cassandra 1.2+ or DSE 3.2+
+* The cluster is running Apache Cassandra 1.2+ or DSE 3.2+
 
-2.  in `cassandra.yaml` you have set:
+* In `cassandra.yaml` you have set:
 
     ```
     start_native_transport: true
     rpc_address: IP or hostname reachable from the client
     ```
 
-3.  machines in the cluster can accept connections on **port 9042**
+* Machines in the cluster accept connections on **port 9042**
 
     _Note_: the client port can be configured using the `native_transport_port` in `cassandra.yaml`.
 
