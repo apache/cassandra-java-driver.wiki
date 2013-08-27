@@ -1,4 +1,4 @@
-In order to ensure that the Java driver can connect to a Cassandra or DSE cluste, check the following requirements:
+In order to ensure that the Java driver can connect to a Cassandra or DSE cluster, check the following requirements:
 
 * The cluster is running Apache Cassandra 1.2+ or DSE 3.2+
 
