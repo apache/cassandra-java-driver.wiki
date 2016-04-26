@@ -1,1 +1,0 @@
-# Cassandra Java Driver Configurations
